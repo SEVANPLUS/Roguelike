@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0999b31d523bcf1448f04543835f41b9, type: 3}
+  m_Name: wooden greatsword
+  m_EditorClassIdentifier: 
+  itemName: wooden greatsword
+  icon: {fileID: 21300000, guid: 62053ed690017d143bd2cfa8e5dc3ff5, type: 3}
+  isStackAble: 0
+  maxCount: 1
+  isEquipment: 1
+  equipmentType: 4
+  is2handed: 1
+  addHealth: 0
+  addMaxHealth: 0
+  addMana: 0
+  addMaxMana: 0
+  eqSTR: 2
+  eqCRIT: 0.05
